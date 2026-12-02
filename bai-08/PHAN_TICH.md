@@ -53,8 +53,8 @@ Trả về ket_qua
 
 | Tiêu chí | Giải pháp 1 | Giải pháp 2 |
 |---|---|---|
-| Tốc độ (Big-O, số đo) | O(N^2) (Chậm) | O(N log N) (Nhanh) |
-| Bộ nhớ phụ | O(N) | O(N) |
+| Tốc độ (Big-O, số đo) | O(n^2) (Chậm) | O(n log n) (Nhanh) |
+| Bộ nhớ phụ | O(n) | O(n) |
 | Độ dễ đọc | Dễ | Trung bình |
 | Dễ bảo trì | Dễ | Dễ |
 | Phù hợp lô 200.000 mã | Không (mất nhiều giờ) | Có (khoảng 2 giây) |
